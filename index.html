@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Jerestudios comunidad gamer</title>
+<meta name="claude:search" content="Sitio web de Jerestudios, una comunidad gamer en español. Presenta qué se hace en la comunidad, cómo sumarse, las reglas, preguntas frecuentes y contacto. Página de inicio amarilla y violeta con un televisor retro y un joystick ilustrados. También: web de clan, landing page de comunidad de videojuegos.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Jerestudios es una comunidad gamer en español para encontrar con quién jugar, compartir partidas y hablar de videojuegos. Conocé las reglas y sumate.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_LA">
+<meta property="og:title" content="Jerestudios, comunidad gamer">
+<meta property="og:description" content="Encontrá con quién jugar, compartí tus partidas y hablá de videojuegos.">
+<meta name="theme-color" content="#ffc629">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Jerestudios","description":"Comunidad gamer en español","email":"jerestudiosoficial@gmail.com","sameAs":["https://www.instagram.com/jerestudiosoficial/"]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--sun:#ffc629;--plum:#2d123f;--red:#f0402f;--bg:light-dark(#fff,#1f0b2d);--ink:light-dark(#2d123f,#fff3d6);--soft:light-dark(#fff0c2,#3a1a50)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:"Lilita One",Rubik,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,52px)}h2{font-size:clamp(32px,4vw,44px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(48px,7vw,88px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.sun{background:var(--sun);color:var(--plum)}
+.plum{background:var(--plum);color:#fff3d6}
+header{padding:12px max(5vw,16px)}
+header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px}
+.logo{font-size:28px;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 20px}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{padding:16px max(5vw,16px) 0;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center}
+.hero svg{overflow:visible;display:block;width:100%;height:auto}
+.hero p{margin:18px 0 26px;font-size:19px}
+.hero .t{position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:14px;background:#cf2c1d;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 5px 0 var(--plum)}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--plum)}
+.do{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px}
+.do svg{width:88px;height:88px;display:block;margin-bottom:16px}
+.do p,.steps p{margin-top:8px}
+.note{font-size:14px;margin-top:32px}
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.steps b{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#cf2c1d;color:#fff;font:400 32px "Lilita One",sans-serif;margin-bottom:16px;box-shadow:0 5px 0 #12061b}
+.two{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px 64px}
+.rules{margin:0;padding:0;list-style:none}
+.rules li{padding:16px 0;border-bottom:2px solid var(--soft)}
+.rules strong{display:block;font-size:19px}
+.faq{background:var(--soft)}
+summary{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:700;font-size:19px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 30px "Lilita One",sans-serif}
+details[open] summary::after{content:"–"}
+details{border-bottom:2px solid var(--ink)}details p{padding-bottom:18px}
+.con{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.con div{background:var(--plum);color:#fff3d6;border-radius:18px;padding:26px}
+.con p{margin-top:6px;overflow-wrap:anywhere;font-size:19px}
+footer{padding:28px max(5vw,16px)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center}
+.jump{animation:j 1.8s ease-in-out infinite}
+@keyframes j{0%,55%,100%{transform:none}28%{transform:translateY(-34px)}}
+@media(max-width:640px){.hero .in,.do,.steps,.two,.con{grid-template-columns:minmax(0,1fr)}.hero .in{gap:20px}nav{gap:0 16px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){.jump{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="sun"><div class="in">
+<a class="logo" href="#inicio">Jerestudios</a>
+<nav aria-label="Principal"><a href="#comunidad">Comunidad</a><a href="#sumate">Sumate</a><a href="#reglas">Reglas</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<section class="hero sun" id="inicio"><div class="in">
+<div class="t"><h1>Tu comunidad para jugar en equipo</h1>
+<p>En Jerestudios encontrás gente con quien jugar, compartir tus mejores partidas y hablar de videojuegos en español.</p>
+<a class="btn" href="#sumate">Quiero sumarme</a></div>
+<svg viewBox="0 0 700 560" role="img" aria-label="Un televisor retro con un juego de plataformas y un joystick conectado">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#35b6c9"/><stop offset="1" stop-color="#a9e6dc"/></linearGradient>
+<linearGradient id="pad" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ecd9c8"/></linearGradient>
+<clipPath id="scr"><rect x="112" y="92" width="400" height="280" rx="30"/></clipPath></defs>
+<circle cx="370" cy="270" r="265" fill="#ffd95f"/>
+<rect x="-2500" y="470" width="6000" height="90" fill="#f0a500"/>
+<ellipse cx="365" cy="474" rx="315" ry="18" fill="#c97f00"/>
+<path d="M300 56 210 -6M330 56 440 -10" stroke="#2d123f" stroke-width="8" stroke-linecap="round"/>
+<path d="M140 425h50l-14 48h-26zM530 425h50l-10 48h-26z" fill="#1c0929"/>
+<rect x="70" y="50" width="580" height="385" rx="46" fill="#cf2c1d"/>
+<path d="M70 380v9a46 46 0 0 0 46 46h488a46 46 0 0 0 46-46v-9a46 46 0 0 1-46 28H116a46 46 0 0 1-46-28z" fill="#971a10"/>
+<path d="M112 62h490" stroke="#ff8572" stroke-width="7" stroke-linecap="round"/>
+<rect x="94" y="76" width="436" height="312" rx="42" fill="#2d123f"/>
+<g clip-path="url(#scr)">
+<path fill="url(#sky)" d="M112 92h400v280H112z"/>
+<circle cx="440" cy="146" r="28" fill="#fff3d6"/>
+<path d="M100 330q70-120 150-40 70-110 150-20 60-50 130 0v110H100z" fill="#6bcbc4"/>
+<path d="M140 150h80v-14h-16v-14h-40v14h-24z" fill="#fff"/>
+<path d="M112 328h176v50H112zM346 328h170v50H346z" fill="#8b4a2b"/>
+<path d="M112 322h176v18H112zM346 322h170v18H346z" fill="#ffc629"/>
+<path d="M300 226h92v24h-92z" fill="#cf2c1d"/><path d="M300 226h92v7h-92z" fill="#ff8572"/>
+<g fill="#ffc629" stroke="#2d123f" stroke-width="4"><circle cx="318" cy="200" r="12"/><circle cx="346" cy="200" r="12"/><circle cx="374" cy="200" r="12"/></g>
+<g class="jump"><path d="M212 254h36v10h12v10h-48z" fill="#cf2c1d"/><path d="M212 274h40v18h-40z" fill="#ffd9b0"/><path d="M238 276h7v9h-7z" fill="#2d123f"/><path d="M206 292h50v18h-50z" fill="#2d123f"/><path d="M210 310h16v12h-16zM236 310h20v12h-20z" fill="#5b2b7a"/></g>
+<g><path d="M432 292h44v30h-44z" fill="#5b2b7a"/><path d="M440 282h28v10h-28z" fill="#5b2b7a"/><path d="M438 298h10v10h-10zM460 298h10v10h-10z" fill="#fff"/><path d="M438 302h5v6h-5zM460 302h5v6h-5z" fill="#2d123f"/></g>
+<path d="M112 92h130L150 372h-38z" fill="#fff" opacity=".13"/>
+</g>
+<g><circle cx="590" cy="132" r="30" fill="#2d123f"/><path d="M590 132V108" stroke="#ffc629" stroke-width="7" stroke-linecap="round"/><circle cx="590" cy="212" r="30" fill="#2d123f"/><path d="m590 212 18-15" stroke="#ffc629" stroke-width="7" stroke-linecap="round"/><path d="M562 280h56M562 300h56M562 320h56M562 340h56" stroke="#971a10" stroke-width="8" stroke-linecap="round"/></g>
+<path d="M430 430C430 370 610 400 640 450S760 540 2500 510" fill="none" stroke="#2d123f" stroke-width="9"/>
+<g transform="translate(248 398) rotate(-5 160 70)">
+<path d="M70 22h210c50 0 76 44 82 92 5 44-42 56-68 24l-22-26H78l-22 26c-26 32-73 20-68-24C-6 66 20 22 70 22z" fill="#8f5c12" transform="translate(4 14)"/>
+<path d="M70 12h210c50 0 76 44 82 92 5 44-42 56-68 24l-22-26H78l-22 26c-26 32-73 20-68-24C-6 56 20 12 70 12z" fill="url(#pad)" stroke="#2d123f" stroke-width="6"/>
+<path d="M58 34h22v19h19v22H80v19H58V75H39V53h19z" fill="#2d123f"/>
+<path d="M150 60h22M182 60h22" stroke="#2d123f" stroke-width="10" stroke-linecap="round"/>
+<circle cx="278" cy="40" r="12" fill="#cf2c1d"/><circle cx="278" cy="88" r="12" fill="#168a9c"/><circle cx="254" cy="64" r="12" fill="#ffc629"/><circle cx="302" cy="64" r="12" fill="#5b2b7a"/>
+</g></svg>
+</div></section>
+
+<section class="band" id="comunidad"><div class="in">
+<h2>Qué hacemos en la comunidad</h2>
+<div class="do">
+<article><svg viewBox="0 0 88 88" aria-hidden="true"><rect width="88" height="88" rx="22" fill="#ffc629"/><circle cx="31" cy="34" r="12" fill="#2d123f"/><path d="M10 70c0-28 42-28 42 0z" fill="#2d123f"/><circle cx="59" cy="38" r="10" fill="#cf2c1d"/><path d="M42 70c0-24 36-24 36 0z" fill="#cf2c1d"/></svg><h3>Jugamos juntos</h3><p>Armá equipo para tus juegos favoritos sin depender de desconocidos al azar.</p></article>
+<article><svg viewBox="0 0 88 88" aria-hidden="true"><rect width="88" height="88" rx="22" fill="#cf2c1d"/><path d="M22 20h44a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H42L28 74V60h-6a8 8 0 0 1-8-8V28a8 8 0 0 1 8-8z" fill="#ffc629"/><g fill="#2d123f"><circle cx="30" cy="40" r="5"/><circle cx="44" cy="40" r="5"/><circle cx="58" cy="40" r="5"/></g></svg><h3>Hablamos de videojuegos</h3><p>Novedades, recomendaciones y trucos, con gente que juega lo mismo que vos.</p></article>
+<article><svg viewBox="0 0 88 88" aria-hidden="true"><rect width="88" height="88" rx="22" fill="#168a9c"/><rect x="14" y="22" width="60" height="42" rx="8" fill="#fff3d6"/><path d="M37 32v22l19-11z" fill="#2d123f"/></svg><h3>Compartimos partidas</h3><p>Mostrá tus clips, tus logros y esa jugada que nadie te cree.</p></article>
+</div></div></section>
+
+<section class="band plum" id="sumate"><div class="in">
+<h2>Cómo sumarte</h2>
+<ol class="steps">
+<li><b>1</b><h3>Escribinos</h3><p>Mandanos un mensaje por Instagram o email.</p></li>
+<li><b>2</b><h3>Contanos qué jugás</h3><p>Decinos tus juegos, tu plataforma y en qué horarios te conectás.</p></li>
+<li><b>3</b><h3>Entrá a jugar</h3><p>Te presentamos al grupo y armás tu primera partida.</p></li>
+</ol></div></section>
+
+<section class="band" id="reglas"><div class="in two">
+<div><h2>Reglas para que todos la pasen bien</h2></div>
+<ul class="rules">
+<li><strong>Respeto siempre</strong>Sin insultos, acoso ni discriminación, ni siquiera cuando perdemos.</li>
+<li><strong>Juego limpio</strong>Nada de trampas, hacks ni cuentas robadas.</li>
+<li><strong>Cuidá tus datos</strong>No compartas tu dirección, tu teléfono ni tus contraseñas, y no se los pidas a nadie.</li>
+<li><strong>Sin spoilers ni spam</strong>Avisá antes de contar un final y no llenes el chat de publicidad.</li>
+</ul></div></section>
+
+<section class="band faq"><div class="in two">
+<h2>Preguntas frecuentes</h2>
+<div>
+<details open><summary>¿Tengo que jugar bien?</summary><p>No. Hay lugar para quienes compiten y para quienes juegan solo para divertirse.</p></details>
+<details><summary>¿Desde dónde puedo participar?</summary><p>Desde cualquier lugar. La comunidad es online y hablamos en español.</p></details>
+<details><summary>¿Qué hago si alguien me molesta?</summary><p>Escribinos por cualquiera de los medios de contacto y contanos qué pasó.</p></details>
+</div></div></section>
+
+<section class="band sun" id="contacto"><div class="in">
+<h2>Hablemos</h2>
+<div class="con">
+<div><h3>Instagram</h3><p><a href="https://www.instagram.com/jerestudiosoficial/">@jerestudiosoficial</a></p></div>
+<div><h3>Email</h3><p><a href="mailto:jerestudiosoficial@gmail.com">jerestudiosoficial@gmail.com</a></p></div>
+</div>
+</div></section>
+</main>
+<footer class="plum"><div class="in"><span class="logo">Jerestudios</span><span>Comunidad gamer en español</span></div></footer>
+</body>
+</html>
